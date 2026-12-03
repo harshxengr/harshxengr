@@ -1,6 +1,6 @@
 # Hi, I'm Harsh Saini 👋
 
-**Backend & Applied AI Engineer** | CS graduate (2026) | Roorkee, India
+**Applied AI Engineer** | CS graduate (2026) | Roorkee, India
 
 I build LLM-powered applications in Python, focusing on retrieval pipelines, structured information extraction, REST APIs, vector search and containerized deployments.
 
