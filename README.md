@@ -1,44 +1,59 @@
 # Hi, I'm Harsh Saini 👋
 
-**Backend Engineer** | CS graduate (2026) | Roorkee, India
+**Backend & Applied AI Engineer** | CS graduate (2026) | Roorkee, India
 
-I build real-time, event-driven backend systems with **TypeScript and Node.js**: REST APIs, WebSocket services, relational data models, and background job pipelines with Redis. I care about secure access control, reliable state handling, and code that is easy to test and deploy.
+I build LLM-powered applications in Python, focusing on retrieval pipelines, structured information extraction, REST APIs, vector search and containerized deployments.
 
-I'm looking for a **Backend Engineer** role (remote, or on-site in tier 1 Indian cities).
+I care about measuring AI quality, grounding outputs in source evidence, handling uncertainty reliably, and writing code that is easy to test and deploy.
+
+I'm looking for an **Backend / Applied AI / GenAI Engineer** role (remote, or on-site in tier 1 Indian cities).
 
 ---
 
 ## Featured Projects
 
-### [WorkspaceAI](https://github.com/harshxengr) | Real-Time Collaboration & AI Knowledge Assistant
-A collaborative workspace with an AI knowledge assistant.
-- REST APIs with authentication and role-based access control (RBAC)
-- Real-time updates over WebSockets
-- Relational data modeling with PostgreSQL and Prisma
-- **Stack:** Node.js, TypeScript, Express.js, PostgreSQL, Prisma, WebSockets
+### [ResumeMatch AI](https://github.com/harshxengr/ResumeMatch-AI) | Evidence-Grounded Resume Analysis & Skill-Gap Assessment
 
-<!-- EDIT: replace the link above with the exact repo URL, then add 1-2 bullets with real results (e.g. what it handles, how it is deployed) -->
+An explainable AI system that compares resumes against job requirements, verifies supporting evidence, and identifies skill gaps without relying on LLM-generated scores.
 
-### [Incident-Triage-Agent](https://github.com/harshxengr) | AI-Powered Incident Management System
-An agent-based system that triages incidents through reliable state transitions.
-- Multi-agent workflow with evaluation-driven iteration
-- Real-time status updates over WebSockets
-- Redis-backed asynchronous processing (Streams / Pub-Sub)
-- **Stack:** Node.js, TypeScript, PostgreSQL, Redis, WebSockets
+**Live demo:** [resumematch-ai-kt0v.onrender.com](https://resumematch-ai-kt0v.onrender.com/) | [API Docs](https://resumematch-ai-kt0v.onrender.com/docs)
 
-<!-- EDIT: replace the link above with the exact repo URL, and keep only the bullets that match what you built -->
+- Built a schema-constrained LLM extraction pipeline using Groq and Pydantic to extract job requirements, skills, experience and supporting evidence from PDF and DOCX documents.
+- Implemented hybrid skill matching using exact matches, normalized aliases, curated skill relationships and contextual classification to distinguish demonstrated, claimed, learning-stage and negated skills.
+- Separated LLM extraction from deterministic scoring, with source-evidence validation, alternative skill requirements and scope-aware experience assessment.
+- Developed asynchronous batch processing with bounded concurrency, request deadlines, partial failure handling, and inference latency and token usage logging.
+- Added unit, API integration and regression tests covering document validation, structured outputs, scoring and concurrency.
+- Containerized with Docker and deployed on Render with a public sample demo and token-protected live inference.
+- **Stack:** Python, FastAPI, Pydantic, Groq API, asyncio, pypdf, python-docx, pytest, Docker.
+
+### [Nirdesh AI](https://github.com/harshxengr/Nirdesh) | RAG over RBI Regulations, with Measured Accuracy
+
+Ask a question in plain English and get an answer with the document and page it came from. If the documents don't contain the answer, it says so instead of guessing.
+
+**Live demo:** [nirdesh-ai.onrender.com](https://nirdesh-ai.onrender.com/)
+
+- End-to-end retrieval pipeline: PDF download and parsing, 200-word chunking, local embeddings (`bge-small-en-v1.5`), and exact cosine search with PostgreSQL + pgvector.
+- FastAPI service that answers only from the top 5 retrieved passages and returns page-level citations.
+- Evaluation harness on a 61-question test set: **90% retrieval hit@5, 82% answer correctness (LLM-judged), and 100% refusal on unanswerable questions.**
+- Ran controlled experiments on chunk size and retrieval depth, and rejected a change that improved retrieval but lowered answer quality.
+- Packaged with Docker and deployed on Render, with hosted PostgreSQL on Neon.
+- **Stack:** Python, FastAPI, PostgreSQL, pgvector, fastembed, Groq API, Docker.
+
+*Both applications are hosted on Render's free tier and may experience cold starts after inactivity.*
 
 ---
 
 ## Tech Stack
 
 | Area | Technologies |
-|---|---|
-| **Languages** | TypeScript, JavaScript, Python |
-| **Backend** | Node.js, Express.js, Bun.js, REST APIs, WebSockets |
-| **Databases** | PostgreSQL, MongoDB, Redis, Prisma ORM |
-| **Async & Messaging** | Redis Streams, Pub/Sub, message queues |
-| **DevOps & Tools** | Docker, GitHub Actions (CI/CD), Git, Postman, Linux
+| --- | --- |
+| **Language** | Python |
+| **Applied AI** | RAG, embeddings, structured LLM outputs, prompt engineering, hybrid skill matching, AI evaluations |
+| **LLM & Retrieval** | Groq API, fastembed, pgvector |
+| **Backend** | FastAPI, REST APIs, Pydantic, asyncio |
+| **Databases** | PostgreSQL, pgvector, Redis |
+| **Testing & Quality** | pytest, Ruff, unit testing, integration testing |
+| **DevOps & Tools** | Docker, GitHub Actions, uv, Git, Postman, Linux |
 
 ---
 
