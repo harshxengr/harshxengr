@@ -6,7 +6,7 @@ I build LLM-powered applications in Python, focusing on retrieval pipelines, str
 
 I care about measuring AI quality, grounding outputs in source evidence, handling uncertainty reliably, and writing code that is easy to test and deploy.
 
-I'm looking for an **Backend / Applied AI / GenAI Engineer** role (remote, or on-site in tier 1 Indian cities).
+I'm looking for an **Applied AI / GenAI Engineer** role (remote, or on-site in tier 1 Indian cities).
 
 ---
 
